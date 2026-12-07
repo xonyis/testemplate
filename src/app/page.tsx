@@ -48,7 +48,7 @@ export default function Home() {
         <section id="accueil" className="mx-auto w-full max-w-5xl px-6 pb-20 pt-16 sm:pt-24">
           <p className="text-xs uppercase tracking-[0.22em] text-muted">Studio d&apos;intérieur · Lyon</p>
           <h1 className="mt-5 max-w-3xl font-serif text-5xl leading-[1.05] tracking-tight sm:text-7xl">
-            Des intérieurs calmes, dessinés pour rester.
+            Des intérieurs calmes, dessinés et inspirés pour rester.
           </h1>
           <p className="mt-6 max-w-xl text-lg leading-8 text-muted">
             Nous accompagnons maisons et lieux de travail, du premier croquis jusqu&apos;à la dernière matière.
